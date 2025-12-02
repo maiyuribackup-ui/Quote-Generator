@@ -1,0 +1,7 @@
+{
+  "name": "Maiyuri Brick Quotes",
+  "description": "An interactive animated quote generator and voice assistant for Maiyuri Interlock Bricks using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maiyuri Interlock Bricks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rokkitt:wght@500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Rokkitt', 'serif'],
+            },
+            colors: {
+              brick: {
+                50: '#fdf3f2',
+                100: '#fbe6e5',
+                200: '#f7d3d0',
+                300: '#f0b2ad',
+                400: '#e5857d',
+                500: '#d75a50',
+                600: '#c13d33',
+                700: '#a13028',
+                800: '#862b25',
+                900: '#6f2824',
+              },
+              concrete: {
+                50: '#f6f7f8',
+                100: '#ecedef',
+                200: '#d5d8dc',
+                300: '#b3b9bf',
+                400: '#8e97a0',
+                500: '#717b86',
+                600: '#5a626c',
+                700: '#494f56',
+                800: '#3f4349',
+                900: '#36393d',
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f6f7f8;
+      }
+      .brick-pattern {
+        background-image: radial-gradient(#d75a50 1px, transparent 1px);
+        background-size: 20px 20px;
+        opacity: 0.1;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
